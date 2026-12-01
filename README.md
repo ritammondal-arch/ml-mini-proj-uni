@@ -110,15 +110,6 @@ This correlation matrix (a grid showing how strongly each pair of columns moves 
 
 ---
 
-## Slides and viva cheat sheet
-
-Everything you need for the class presentation is in `presentation/`:
-- [`presentation/Project_Presentation.pptx`](presentation/Project_Presentation.pptx): Editable 6-slide widescreen deck built with `python-pptx` (a Python library for generating PowerPoint files directly from code).
-- [`presentation/Project_Presentation.pdf`](presentation/Project_Presentation.pdf): Clean 6-slide PDF deck safe for any classroom projector.
-- [`presentation/Viva_Quick_Reference.pdf`](presentation/Viva_Quick_Reference.pdf): A 1-page cheat sheet with core formulas, dataset facts, and answers to five common viva questions.
-
----
-
 ## Files in this repo
 
 ```
@@ -186,14 +177,12 @@ Click the badge below to open [`project_notebook.ipynb`](project_notebook.ipynb)
 
 ## Team members
 
-Course: CSE, Artificial Intelligence and Machine Learning (Section F1), 2026 to 2027.
+Course: B.Tech - CSE, Machine Learning, 5th Semester.
 
 | Name | Student ID / Roll No. | What they worked on |
 |---|---|---|
-| **Student 1** | `2024-CSE-001` | K-Means model training and group count tuning |
-| **Student 2** | `2024-CSE-002` | Data loading, cleanup, and scaling |
-| **Student 3** | `2024-CSE-003` | Exploratory charts and summary numbers |
-| **Student 4** | `2024-CSE-004` | Slides, PDF exports, and viva cheat sheet |
+| **Shaurjya Das** | `2024-CSE-001` | K-Means model training and group count tuning |
+| **Ritam Mandal** | `2024-CSE-002` | Data loading, cleanup, and scaling |
 
 ---
 
