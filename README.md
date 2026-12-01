@@ -181,8 +181,8 @@ Course: B.Tech - CSE, Machine Learning, 5th Semester.
 
 | Name | Student ID / Roll No. | What they worked on |
 |---|---|---|
-| **Shaurjya Das** | `241001001092` | K-Means model training and group count tuning |
-| **Ritam Mandal** | `241001001092` | Data loading, cleanup, and scaling |
+| **Shaurjya Das** | `241001001092` | K-Means model training and data cleanup  |
+| **Ritam Mandal** | `241001001092` | Data loading, group count tuning, and scaling |
 
 ---
 
